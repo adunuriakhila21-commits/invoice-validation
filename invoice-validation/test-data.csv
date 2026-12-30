@@ -1,0 +1,4 @@
+invoice_id,date,customer_code,quantity,unit_price,tax_rate
+nniv001,2026-11-24,001,2,100,10
+nniv002,2026-11-24,002,abc,200,10
+nniv003,2026-11-24,003,-1,200,10

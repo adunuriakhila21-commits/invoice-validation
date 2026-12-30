@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid invoices processed and totals calculated,Valid invoice rows written to output.csv,Pass,T01-normal-input.png
+T02,Empty input,Header-only output and empty error log,Header-only output produced and error log empty,Pass,T02-empty-input.png
+T03,Constraint violation,Invalid quantities rejected and logged,Non-numeric and negative quantities logged; valid total 220.00,Pass,T03-constraint-violation.png
